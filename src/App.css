@@ -1,0 +1,12 @@
+.main_component {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.accord_mn_comp {
+  display: flex;
+  width: 70%;
+  flex-direction: column;
+}
